@@ -1,0 +1,7 @@
+	
+    
+                      Model A (slechte data)	Model B (goede data)
+Aantal goed (van 10)	     4	                         8
+Score in procenten	         40 %	                     80 %
+Wat ging vooral fout?	Als er verschillende          vond de vorm van de bril
+                        hoeken werden gebruikt          nog moeilijk
